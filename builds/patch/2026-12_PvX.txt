@@ -1,0 +1,22 @@
+Relic of the Eternal Alchemy: Reduced the base healing from 37 to 25 and the healing power coefficient from 0.023 to 0.01 in PvP only.
+Relic of Cerus: Fixed an issue that caused this relic to interact with the quickness boon.
+Meteor Shower: Fixed an issue that caused this skill to not properly grant evoker charge.
+Vicious Empowerment: Fixed an issue that caused this trait to apply its effects to the wrong target.
+Plasmatic State: Fixed an issue that caused the second hit to deal incorrect damage in PvE and WvW.
+Renewing Splendor: Reduced the base healing from 295 to 196 in PvP only.
+Hunter's Fortification: Reduced the base healing from 357 to 261 in PvP only.
+Rejuvenating Respite: Fixed an issue that caused this trait to grant more pages than intended.
+Searing Spell: Reduced the burning duration from 2.5 seconds to 1 second in PvE only.
+Flame Rush: Reduced the burning duration from 12 seconds to 8 seconds in PvE only.
+Flame Surge: Reduced the burning duration from 12 seconds to 8 seconds in PvE only.
+Fervid Conviction: Reduced the number of targets from 5 to 3 in PvE only.
+Stalwart Speed: Reduced the quickness duration from 2 seconds to 1.5 seconds in WvW only.
+Imbued Haste: Reduced the condition damage increase from 10% to 5% in PvE only.
+Time Bomb: Fixed an issue that caused the damage increase to fail when applied by multiple players simultaneously.
+Apex Predator: Reduced the power coefficient per strike from 0.15 to 0.125 in PvP only.
+Forerunner of Death: Reduced the damage increase from 25% to 20% in PvE only.
+Beguiling Haze: Fixed an issue that caused this skill to deal more damage than intended in PvE.
+Deadly Ambition: Fixed an issue that prevented this trait from properly applying poison.
+Panic Strikes: Fixed an issue that caused this trait to apply less poison than intended with Potent Poison.
+Deadeye's Mark: Fixed an issue that caused the melee version of this skill to require line of sight.
+Rupturing Smash: Fixed an issue that caused this skill to fail to strike enemies when used in quick succession.
